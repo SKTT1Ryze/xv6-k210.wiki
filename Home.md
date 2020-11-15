@@ -8,4 +8,4 @@ This repo is trying to port MIT OS xv6-riscv on kendryte k210 with MMU.
 
 ## RustSBI
 
-## Doc
+## Document
