@@ -9,7 +9,7 @@ This repo is trying to port MIT OS xv6-riscv on kendryte k210 with MMU.
 - [x] S mode extern interrupt
 - [x] Receive uarths message
 - [x] SD card driver
-- [ ] Process management
+- [x] Process management
 - [ ] File system
 - [ ] User program
 
