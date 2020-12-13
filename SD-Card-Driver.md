@@ -39,7 +39,7 @@
 把代码整理一下 push 到 github 上去后，整个人松了一口气。  
 
 ## 运行结果
-[sdcard](https://github.com/SKTT1Ryze/xv6-k210/tree/main/img/sdcard.png)  
+![sdcard](https://github.com/SKTT1Ryze/xv6-k210/tree/main/img/sdcard.png)  
 
 ## 尾声
 可以读写 SD 卡之后，就可以开始文件系统的移植了，如果顺利的话，文件系统应该只需要替换一些接口就行了，但应该不会这么顺利，还是会有很多坑在等着我们。  
